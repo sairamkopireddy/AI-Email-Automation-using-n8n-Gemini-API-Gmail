@@ -1,0 +1,6 @@
+{
+  "project": "AI Email Automation",
+  "platform": "n8n",
+  "status": "In Development",
+  "description": "AI-powered email processing using Gmail and Google Gemini API"
+}
